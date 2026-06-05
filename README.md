@@ -1,7 +1,7 @@
 # Haoming Tang, PhD
 
 **Higher Education Professional | Instructional Designer | Program Coordinator**
-📍 Langley, British Columbia | ✉️ [harrymtang@gmail.com](mailto:harrymtang@gmail.com) | 📞 604-354-6236
+✉️ [harrymtang@gmail.com](mailto:harrymtang@gmail.com) | 📞 604-354-6236
 🌐 [GitHub Portfolio](https://haomingtang.github.io) | 💼 [LinkedIn Profile](https://www.linkedin.com/in/haoming-t-a43376a6/)
 
 ---
